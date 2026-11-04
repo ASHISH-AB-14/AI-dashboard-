@@ -1,4 +1,4 @@
-# GharPey Unified AI Command Centre
+# Unified AI Command Centre
 
 A intelligent, multilingual communication management platform for WhatsApp, Email, and Voice interactions with AI-driven intent detection, sentiment analysis, and automated response suggestions.
 
